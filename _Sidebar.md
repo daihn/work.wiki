@@ -1,3 +1,21 @@
 ## DB大数据的数据替换
 
-* [MFC之创建一个窗口](https://github.com/daihn/summary/wiki/MFC%E4%B9%8B%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AA%97%E5%8F%A3)
+* [项目总结](hhttps://github.com/daihn/work/wiki/DB%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%9A%84%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E6%80%BB%E7%BB%93)
+
+* 时间测试
+
+* 约束条件的增加和删除
+
+* 主外键介绍
+
+* sqlBulkCopy介绍
+
+* Bcp的介绍
+
+* 存储过程介绍
+
+* DB的备份和还原
+
+* 临时表
+
+* 其他的一些SQL语句的记录
