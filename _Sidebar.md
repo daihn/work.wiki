@@ -2,7 +2,7 @@
 
 * [项目总结](https://github.com/daihn/work/wiki/DB%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%9A%84%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E6%80%BB%E7%BB%93)
 
-* 时间测试
+* 时间测试(https://github.com/daihn/work/wiki/C%23-%E5%85%B3%E4%BA%8E%E6%97%B6%E9%97%B4%E6%B5%8B%E8%AF%95)
 
 * 约束条件的增加和删除
 
