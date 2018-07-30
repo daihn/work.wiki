@@ -8,7 +8,7 @@
 
 * [主外键介绍](https://github.com/daihn/work/wiki/%E4%B8%BB%E5%A4%96%E9%94%AE%E4%BB%8B%E7%BB%8D)
 
-* sqlBulkCopy介绍
+* [sqlBulkCopy介绍](https://github.com/daihn/work/wiki/SqlBulkCopy%E4%BB%8B%E7%BB%8D)
 
 * Bcp的介绍
 
