@@ -10,7 +10,7 @@
 
 * [sqlBulkCopy介绍](https://github.com/daihn/work/wiki/SqlBulkCopy%E4%BB%8B%E7%BB%8D)
 
-* Bcp的介绍
+* [Bcp的介绍](https://github.com/daihn/work/wiki/BCP%E4%BB%8B%E7%BB%8D)
 
 * 存储过程介绍
 
