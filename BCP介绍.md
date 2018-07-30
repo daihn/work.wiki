@@ -47,4 +47,36 @@
     -k
     指定空列使用null值插入，而不是这列的默认值。
 
-cmd："bcp.exe 表名 out 生成文件路径名 -n -S 127.0.0.1 -T "\t" -c"
+cmd：bcp.exe 表名 out 生成文件路径名 -n -S 127.0.0.1 -T "\t" -c
+cmd: bcp "select * from 表名" queryout D:\t3.txt -n -S 127.0.0.1 -U sa -P zxcvbASDFG123 -t -c
+
+- C# 调用exe程序。
+<pre>
+public static string[] RunCmd(string cmd, string args)
+        {
+            string[] res = new string[2];
+            var p = CreateCmdProcess(cmd, args);
+            res[0] = p.StandardOutput.ReadToEnd();
+            res[1] = p.ExitCode();
+            p.Close();
+            return res;
+        }
+ 
+        public static System.Diagnostics.Process CreateCmdProcess(string cmd, string args)
+        {
+            var pStartInfo = new System.Diagnostics.ProcessStartInfo(cmd);
+            pStartInfo.Arguments = args;
+            pStartInfo.CreateNoWindow = false;
+            pStartInfo.UseShellExecute = false;
+            pStartInfo.RedirectStandardError = true;
+            pStartInfo.RedirectStandardInput = true;
+            pStartInfo.RedirectStandardOutput = true;
+            return System.Diagnostics.Process.Start(pStartInfo);
+        }
+</pre>
+
+如果ExitCode为零则导入/导出成功。
+如果ExitCode为一则导入/导出失败。
+
+
+
