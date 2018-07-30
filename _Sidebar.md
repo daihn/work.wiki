@@ -1,6 +1,6 @@
 ## DB大数据的数据替换
 
-* [项目总结](hhttps://github.com/daihn/work/wiki/DB%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%9A%84%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E6%80%BB%E7%BB%93)
+* [项目总结](https://github.com/daihn/work/wiki/DB%E5%A4%A7%E6%95%B0%E6%8D%AE%E7%9A%84%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E6%80%BB%E7%BB%93)
 
 * 时间测试
 
