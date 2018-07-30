@@ -4,7 +4,7 @@
 
 * [时间测试](https://github.com/daihn/work/wiki/C%23-%E5%85%B3%E4%BA%8E%E6%97%B6%E9%97%B4%E6%B5%8B%E8%AF%95)
 
-* 约束条件的增加和删除(https://github.com/daihn/work/wiki/%E7%BA%A6%E6%9D%9F%E6%9D%A1%E4%BB%B6%E7%9A%84%E5%A2%9E%E5%8A%A0%E5%92%8C%E5%88%A0%E9%99%A4)
+* [约束条件的增加和删除](https://github.com/daihn/work/wiki/%E7%BA%A6%E6%9D%9F%E6%9D%A1%E4%BB%B6%E7%9A%84%E5%A2%9E%E5%8A%A0%E5%92%8C%E5%88%A0%E9%99%A4)
 
 * 主外键介绍
 
