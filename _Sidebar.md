@@ -14,7 +14,7 @@
 
 * [存储过程介绍](https://github.com/daihn/work/wiki/%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B%E4%BB%8B%E7%BB%8D)
 
-* DB的备份和还原
+* [DB的备份和还原](https://github.com/daihn/work/wiki/%E5%A4%87%E4%BB%BD%E8%BF%98%E5%8E%9F)
 
 * 临时表
 
