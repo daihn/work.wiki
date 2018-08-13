@@ -18,4 +18,4 @@
 
 * [临时表](https://github.com/daihn/work/wiki/%E4%B8%B4%E6%97%B6%E8%A1%A8)
 
-* 其他的一些SQL语句的记录
+* [其他的一些SQL语句的记录](https://github.com/daihn/work/wiki/%E5%85%B6%E4%BB%96%E7%9A%84%E4%B8%80%E4%BA%9BSQL%E8%AF%AD%E5%8F%A5%E7%9A%84%E8%AE%B0%E5%BD%95)
