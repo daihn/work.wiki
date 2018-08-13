@@ -16,6 +16,6 @@
 
 * [DB的备份和还原](https://github.com/daihn/work/wiki/%E5%A4%87%E4%BB%BD%E8%BF%98%E5%8E%9F)
 
-* 临时表
+* [临时表](https://github.com/daihn/work/wiki/%E4%B8%B4%E6%97%B6%E8%A1%A8)
 
 * 其他的一些SQL语句的记录
