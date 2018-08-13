@@ -12,7 +12,7 @@
 
 * [Bcp的介绍](https://github.com/daihn/work/wiki/BCP%E4%BB%8B%E7%BB%8D)
 
-* 存储过程介绍
+* [存储过程介绍](https://github.com/daihn/work/wiki/%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B%E4%BB%8B%E7%BB%8D)
 
 * DB的备份和还原
 
